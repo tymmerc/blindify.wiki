@@ -3,10 +3,9 @@
 
 📦 Project Structure
 --------------------
-
 Project layout::
 
-  blindify/
+   blindify/
    ├─ frontend/        → React (Vite) + TailwindCSS
    ├─ backend/         → Node.js (Express)
    ├─ ai-service/      → Python (FastAPI)
