@@ -80,7 +80,5 @@ Handles smart playlist generation, difficulty adaptation, and hint generation us
 5. Player interacts → responses and scores recorded in DB  
 6. Results are displayed and stored for stats visualization  
 
----
 
-## ⚙️ System Integration
 
