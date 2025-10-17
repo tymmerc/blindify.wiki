@@ -100,11 +100,5 @@ Handles smart playlist generation, difficulty adaptation, and hint generation us
 ⚙️ System Integration
 ---------------------
 
-+----------------+        +----------------+        +-------------------+
-|   Frontend     | -----> |    Backend     | -----> |   PostgreSQL DB   |
-| (React + API)  | <----- | (Express API)  | <----- |   Game Storage    |
-+----------------+        +----------------+        +-------------------+
-         |                        |
-         |                        |
-         |------>  AI Service  <---|
-               (FastAPI + GPT-4)
+<img width="571" height="192" alt="image" src="https://github.com/user-attachments/assets/2e801ad0-2374-4f9a-ace6-338adc58c230" />
+
