@@ -1,0 +1,79 @@
+⚙️ Setup & Installation
+=======================
+
+🧱 Requirements
+---------------
+- Node.js 20+
+- PostgreSQL 15+
+- Python 3.10+
+- Git
+
+---
+
+💻 Installation
+---------------
+
+Clone the project::
+
+   git clone https://github.com/tymeo/blindify.git
+   cd blindify
+
+---
+
+🧠 Backend
+-----------
+
+Set up and launch the backend::
+
+   cd backend
+   npm install
+   npm run dev
+
+---
+
+🎨 Frontend
+------------
+
+Set up and launch the frontend::
+
+   cd frontend
+   npm install
+   npm run dev
+
+---
+
+🤖 AI Service
+--------------
+
+Install and start the AI microservice::
+
+   cd ai-service
+   pip install -r requirements.txt
+   uvicorn main:app --reload
+
+---
+
+⚙️ Environment Variables
+------------------------
+
+Create a ``.env`` file for each service.
+
+**Backend .env**::
+
+   DATABASE_URL=postgresql://user:password@localhost:5432/blindify
+   SPOTIFY_CLIENT_ID=your_client_id
+   SPOTIFY_CLIENT_SECRET=your_client_secret
+
+**AI Service .env**::
+
+   OPENAI_API_KEY=your_openai_key
+
+---
+
+✅ Test Launch
+--------------
+
+1. Start the backend → ``http://localhost:4000``  
+2. Start the frontend → ``http://localhost:5173``  
+3. Start the AI microservice → ``http://localhost:8000``  
+4. Visit the frontend URL and log in with Spotify.
