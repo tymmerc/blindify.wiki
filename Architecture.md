@@ -3,6 +3,7 @@
 
 📦 Project Structure
 --------------------
+
 Project layout::
 
    blindify/
@@ -10,6 +11,7 @@ Project layout::
    ├─ backend/         → Node.js (Express)
    ├─ ai-service/      → Python (FastAPI)
    └─ database/        → PostgreSQL schema and scripts
+
 ---
 
 🧩 Backend (Node.js)
