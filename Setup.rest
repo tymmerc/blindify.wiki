@@ -8,7 +8,6 @@
 - Python 3.10+
 - Git
 
----
 
 💻 Installation
 ---------------
@@ -29,7 +28,6 @@ Set up and launch the backend::
    npm install
    npm run dev
 
----
 
 🎨 Frontend
 ------------
@@ -40,7 +38,6 @@ Set up and launch the frontend::
    npm install
    npm run dev
 
----
 
 🤖 AI Service
 --------------
@@ -51,7 +48,6 @@ Install and start the AI microservice::
    pip install -r requirements.txt
    uvicorn main:app --reload
 
----
 
 ⚙️ Environment Variables
 ------------------------
@@ -68,7 +64,6 @@ Create a ``.env`` file for each service.
 
    OPENAI_API_KEY=your_openai_key
 
----
 
 ✅ Test Launch
 --------------
